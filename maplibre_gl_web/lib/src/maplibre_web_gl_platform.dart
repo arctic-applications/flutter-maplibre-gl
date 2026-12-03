@@ -3704,6 +3704,13 @@ class MapLibreMapController extends MapLibrePlatform
   }
 
   @override
+  Future<ViewPixels> readViewPixels() async {
+    throw UnsupportedError(
+      'readViewPixels needs a native map view; web has none',
+    );
+  }
+
+  @override
   Future<Uint8List> takeSnapshot({
     int? width,
     int? height,

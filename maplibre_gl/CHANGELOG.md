@@ -1,6 +1,7 @@
 ## Unreleased
 
 ### Added
+* **Android, iOS**: `readViewPixels` answers with the pixels the map view shows right now, read back from the live view in tens of milliseconds, where `takeSnapshot` renders the map again offscreen and takes hundreds. Used for example to get a freeze-frame to paint in the map's place while something covers it, or any picture that must be exactly what is on screen. Web answers with an error.
 * **Android, iOS**: [`takeSnapshot`](https://maplibre.org/flutter-maplibre-gl/advanced/snapshot/#attribution-and-logo) takes `attributionEnabled` and `logoEnabled`, to leave the attribution text of the style's sources or the MapLibre logo out of the picture. Both are drawn by default, as before, whatever the widget's own settings. Web snapshots never had either.
 
 ### Fixed
